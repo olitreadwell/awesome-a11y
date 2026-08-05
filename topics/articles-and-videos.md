@@ -4,7 +4,7 @@
 
 | Name | Author |
 |---   |---       |
-| [10 Rules For Efficient Form Design](http://babich.biz/10-rules-for-efficient-form-design/) | Nick Babich |
+| [10 Rules For Efficient Form Design](https://web.archive.org/web/20220924060200/http://babich.biz/10-rules-for-efficient-form-design/) | Nick Babich |
 | [A Software Tester's Guide to Web Accessibility](https://dojo.ministryoftesting.com/lessons/a-software-tester-s-guide-to-web-accessibility)
 | [A11Y Dialog](https://github.com/edenspiekermann/a11y-dialog) | from Edenspiekermann, originally Greg Kraus
 | [Accessibility and React: Tips and Best Practices](https://www.aditus.io/talks/react-and-accessibility/) | João Figueiredo
@@ -34,8 +34,8 @@
 | [The state of accessible web UI frameworks](https://darekkay.com/blog/accessible-ui-frameworks/) | Darek Kay
 | [The Ultimate Guide to the European Accessibility Act for WordPress](https://equalizedigital.com/european-accessibility-act/) | Amber Hinds
 | [Variable Fonts and Dyslexia](http://adrianroselli.com/2018/08/variable-fonts-and-dyslexia.html) | Adrian Roselli
-| [Web accessibility audits powered  the Chrome logo Chrome Accessibility Developer Tools](https://addyosmani.com/a11y/)
-| [What is WAI-ARIA, what does it do for me, and what not?](https://www.marcozehe.de/2014/03/27/what-is-wai-aria-what-does-it-do-for-me-and-what-not/) | Marco Zehe
+| [Web accessibility audits powered  the Chrome logo Chrome Accessibility Developer Tools](https://web.archive.org/web/20160401000000*/addyosmani.com/a11y/)
+| [What is WAI-ARIA, what does it do for me, and what not?](https://web.archive.org/web/20230101000000*/www.marcozehe.de/2014/03/27/what-is-wai-aria-what-does-it-do-for-me-and-what-not/) | Marco Zehe
 | [What is Web Accessibility](http://alistapart.com/article/wiwa) | Trenton Mos
 | [WordPress Page Builder Accessibility Comparison](https://equalizedigital.com/wordpress-page-builder-accessibility/) | Amber Hinds
 | [Writing JavaScript with accessibility in mind](https://medium.com/@matuzo/writing-javascript-with-accessibility-in-mind-a1f6a5f467b9) | Manuel Matuzovic
